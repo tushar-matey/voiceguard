@@ -1,0 +1,11 @@
+services:
+  demo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: voiceguard:latest
+    volumes:
+      - voiceguard_data:/data
+
+volumes:
+  voiceguard_data:
