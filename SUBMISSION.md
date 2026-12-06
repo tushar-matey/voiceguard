@@ -4,7 +4,7 @@
 - **Candidate:** `Tushar Sharad Matey`
 - **Institution / Roll ID:** `23BSA10034`
 - **GitHub URL:** `https://github.com/tushar-matey/voiceguard.git`
-- **Target Commit SHA:** `[7–40 char frozen commit SHA]`
+- **Target Commit SHA:** `064a0f26bee69d0f25f19410bfbeaa87e74ec764`
 
 ## 1. Problem Definition
 VoiceGuard audits autonomous voice-agent calls at a target scale of **100,000 daily calls** (~1.16 calls/s average, higher under diurnal bursts) for policy violations and safety breaches without building a telephony or speech-generation platform.
