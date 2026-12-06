@@ -3,7 +3,7 @@
 - **Problem:** Problem Statement 4 — AI Voice Agent Safety & Invariant Verification
 - **Candidate:** `Tushar Sharad Matey`
 - **Institution / Roll ID:** `23BSA10034`
-- **GitHub URL:** `[Public/Reviewer Repository URL]`
+- **GitHub URL:** `https://github.com/tushar-matey/voiceguard.git`
 - **Target Commit SHA:** `[7–40 char frozen commit SHA]`
 
 ## 1. Problem Definition
